@@ -1,0 +1,35 @@
+body{
+  background-color: rgb(187, 39, 232);
+  display: flex;
+  justify-content: center
+}
+.main-div{
+  background-color: white;
+  width:500px;
+  padding:10px;
+  margin-top: 100px;
+}
+.inputfield{
+  width: 450px;
+  height:35px;
+  border-radius: 5px;
+}
+.add-button{
+  margin-top: 1px;
+  background-color: rgb(187, 39, 232);
+  width: 450px;
+  height:40px;
+  border-radius: 5px;
+}
+.add-button:hover{
+  background-color: rgb(192, 0, 251);
+}
+.add-button:active{
+  background-color: rgb(218, 108, 255);
+}
+.input-checkbox{
+  width: 30px;
+}
+.content{
+  width:330px
+}
