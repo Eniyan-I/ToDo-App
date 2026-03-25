@@ -1,0 +1,2 @@
+This to-do application is a full-stack web project developed using the MERN stack (MongoDB, Express.js, React.js, and Node.js). It provides a seamless, single-page experience for managing daily tasks through a centralized dashboard
+The application allows users to organize their productivity by performing core CRUD operations (Create, Read, Update, Delete) on tasks in real-time. By leveraging JavaScript across the entire stack, the app ensures fast data flow and a consistent development environment.
